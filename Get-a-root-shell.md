@@ -4,7 +4,7 @@ This enables the daemons using NVRAM variables, you will lose access on restart.
 ### Using the new Python tool (please test)
 You need Python, either 2 or 3.
 
-See the project page: https://github.com/Depau/fastgate-python
+See the project page: [Depau/fastgate-python](https://github.com/Depau/fastgate-python#installation)
 
 ### Using the old shell script
 1. Get the script: [link](https://raw.githubusercontent.com/Nimayer/fastgate-toolkit/master/fastgate_tester.sh)
