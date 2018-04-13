@@ -1,12 +1,12 @@
 ## Enable SSH and Telnet daemons on local network
 This enables the daemons using NVRAM variables, you will lose access on restart.
 
-### Using the new Python tool
+### Using the new Python tool (please test)
 You need Python, either 2 or 3.
 
 See the project page: https://github.com/Depau/fastgate-python
 
-### Using the shell script
+### Using the old shell script
 1. Get the script: [link](https://raw.githubusercontent.com/Nimayer/fastgate-toolkit/master/fastgate_tester.sh)
 1. Edit it
 1. Make it executable
