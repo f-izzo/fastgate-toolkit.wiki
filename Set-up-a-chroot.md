@@ -36,16 +36,7 @@ Guide from Debian wiki: [link](https://wiki.debian.org/ArmHardFloatChroot) (repl
     tar -caJf sid-armel.tar.xz sid-armel
     ```
 
-1. Transfer the chroot to the gateway. One easy way is using Python's built-in HTTP server.
-    1. On your computer:
-        ```sh
-        python3 -m http.server` (`-p ####` if you want to use a different port)
-        ```
-    1. On the gateway:
-        ```sh
-        cd /mnt/sda1
-        wget http://<computer ip address>:8000/sid-armel.tar.xz
-        ```
+1. [Transfer the chroot to the gateway](https://github.com/Nimayer/fastgate-toolkit/wiki/Getting-files-into-the-gateway).
 1. Decompress the chroot:
     ```sh
     /statusapi/bin/tar -xJf sid-armel.tar.xz
@@ -53,5 +44,5 @@ Guide from Debian wiki: [link](https://wiki.debian.org/ArmHardFloatChroot) (repl
 1. Chroot
     1. Download the chroot script on your computer: [link](http://github.com/Nimayer/fastgate-toolkit/raw/master/chroot.sh)
     1. Edit the script if you used different paths.
-    1. Use Python's HTTP server to transfer it to the gateway — included busybox doesn't have HTTPS support and will not download files from GitHub.
+    1. Transfer it to the gateway.
     1. `./chroot.sh`
