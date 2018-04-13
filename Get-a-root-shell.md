@@ -1,5 +1,5 @@
 ## Enable SSH and Telnet daemons on local network
-This enables the daemons using NVRAM variables, you will lose access on restart.
+This enables the daemons using NVRAM variables, you will lose access if you reset the router.
 
 ### Using the new Python tool (please test)
 You need Python, either 2 or 3.
