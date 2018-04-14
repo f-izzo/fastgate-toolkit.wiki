@@ -1,4 +1,4 @@
-The "boost"/"stop" device features actually call `/usr/sbin/boost_util.sh` to do their job.
+The "boost"/"stop" web panel features actually call `/usr/sbin/boost_util.sh` to do their job. It looks like doing it manually is a lot more reliable.
 
 ## Limit device bandwidth
 ```sh
