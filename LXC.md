@@ -35,7 +35,7 @@ lxc-create -P /mnt/sda1 -t download -n lxc-test -- --no-validate
 ```
 Will fail because the `tar` built in busybox is missing the `-J` option
 
-### Create a container on another computer
+### Creating a container on another computer
 You can create a compatible container: 
 - by using the `lxc1`(v1.x) package on ubuntu or debian
 - by using a more recent version of LXC (v2.x,v3.x)
