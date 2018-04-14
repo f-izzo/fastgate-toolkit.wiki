@@ -6,12 +6,6 @@ You need Python, either 2 or 3.
 
 See the project page: [Depau/fastgate-python](https://github.com/Depau/fastgate-python#installation)
 
-### Using the old shell script
-1. Get the script: [link](https://raw.githubusercontent.com/Nimayer/fastgate-toolkit/master/fastgate_tester.sh)
-1. Edit it
-1. Make it executable
-1. `./fastgate_tester.sh getroot`
-
 ## Make them persistent
 1. Remount filesystem read-write
     ```sh
