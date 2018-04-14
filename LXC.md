@@ -1,5 +1,7 @@
-# Notes on LXC (currently not working)
+### Notes: 
+LXC is currently __not working__ because of missing `libcap`
 
+### Intro
 A `ls` in `/bin` reveals interesting stuff: LXC.
 This page can be used as a scratchpad until enough information to do something meaningful is gathered.
 
