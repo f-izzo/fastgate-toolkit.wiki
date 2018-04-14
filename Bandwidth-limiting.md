@@ -1,6 +1,7 @@
 The "boost"/"stop" web panel features actually call `/usr/sbin/boost_util.sh` to do their job. It looks like doing it manually is a lot more reliable.
 
 ## Limit device bandwidth
+To ~1 Mbps in my test
 ```sh
 /usr/sbin/boost_util.sh stop 1 [ip address]  # enable
 /usr/sbin/boost_util.sh stop 0 [ip address]  # disable
