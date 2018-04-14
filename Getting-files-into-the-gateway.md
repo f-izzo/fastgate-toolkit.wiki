@@ -32,7 +32,7 @@ Good for small files: bundled netcat seems to have some bugs. Netcat found at `/
 ## Sender listens
 ##### Sender
 ```sh
-cat filename | nc -l 50000
+cat filename | nc -l -p 50000
 ```
 
 ##### Receiver
@@ -43,7 +43,7 @@ nc [sender ip address] 50000 > filename
 ## Receiver listens
 ##### Receiver
 ```sh
-nc -l 50000 > filename
+nc -l -p 50000 > filename
 ```
 
 ##### Sender
