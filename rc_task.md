@@ -1,0 +1,46 @@
+Managed services:
+```
+All tasks listed below: 
+  nvram
+  basic
+  cmd_agent
+  web
+  xdsl
+  wan
+  wifi
+  wifi5g
+  wifi2g
+  guestwifi
+  service
+  voice
+  lan
+  udhcpd
+  dnrd
+  cwmp
+  system_probe
+  ipv6rd
+  dhcp6s
+  radvd
+  ntp
+  ipv6wan
+  log
+  samba
+  homespotgre
+  hotspot
+  hotspot_probe
+  telnetd
+  sshd
+  netbios
+  crontab
+  portmirror
+  qos
+  mcast
+  traffic_monitor
+  firewall
+  twonky
+  upnpd
+  print_server
+  lxc
+  urlfilter
+  usb_wan
+```
