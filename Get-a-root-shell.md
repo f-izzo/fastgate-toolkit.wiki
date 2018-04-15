@@ -7,23 +7,28 @@ You need Python, either 2 or 3.
 See the project page: [Depau/fastgate-python](https://github.com/Depau/fastgate-python#installation)
 
 ## Make them persistent
-1. Remount filesystem read-write
+1. Remount root filesystem read-write
     ```sh
+    mkdir /tmp/ubifs
     /statusapi/bin/mount -o remount,rw /
+    /statusapi/bin/mount -t ubifs ubi0:rootfs_ubifs /tmp/ubifs
     ```
+    The complicated mount is required because a `tmpfs` is mounted on top of /etc and changes are discarded on reboot.
 1. Push [`sshd.sh`](https://raw.githubusercontent.com/Nimayer/fastgate-toolkit/master/sshd.sh) to the gateway (i.e. with an HTTP server or a USB drive)
 1.
     ```sh
-    cp sshd.sh /etc/init.d/
-    chmod 755 /etc/init.d/sshd.sh
-    cd /etc/rc3.d/
+    cp sshd.sh /tmp/ubifs/etc/init.d/
+    chmod 755 /tmp/ubifs/etc/init.d/sshd.sh
+    cd /tmp/ubifs/etc/rc3.d/
     ln -s ../init.d/sshd.sh S99ssh
     ```
 1. Remount filesystem read-only
     ```sh
+    /statusapi/bin/umount /tmp/ubifs
     /statusapi/bin/mount -o remount,ro /
     ```
-    
+1. Reboot.
+
 # How it works
 ## Shell injection
 
