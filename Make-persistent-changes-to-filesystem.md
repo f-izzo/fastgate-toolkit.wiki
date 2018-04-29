@@ -7,7 +7,7 @@ mkdir /tmp/ubifs
 ```
 The complicated mount is required because a `tmpfs` is mounted on top of /etc and changes are discarded on reboot.
 
-The root filesystem is now available at `/tmp/ubifs`. Not that for locations like `/etc` on top which an overlay filesystem is mounted you may need to reboot for changes to be visible.
+The root filesystem is now available at `/tmp/ubifs`. Note that for locations like `/etc` on top which an overlay filesystem is mounted you may need to reboot for changes to be visible.
 
 # Unmount and finalize changes
 
