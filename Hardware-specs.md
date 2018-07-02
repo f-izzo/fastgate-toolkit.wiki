@@ -3,6 +3,11 @@
 - 512MB DDR3-1600 RAM
 - 512MB Flash
 
+# WiFi hardware (wip)
+
+- BCM43217 (14e4:a8db) - b/g/n 2x2
+- BCM4366 (14e4:4365) - ac 4x4
+
 ```
 # lscpu
 Architecture:        armv7l
