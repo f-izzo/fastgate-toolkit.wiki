@@ -4,9 +4,14 @@ This enables the daemons using NVRAM variables, you will lose access if you rese
 ### Using the new Python tool (please test)
 You need Python, either 2 or 3.
 
+It does not work any more with newer versions of the firmware.
+
 See the project page: [Depau/fastgate-python](https://github.com/Depau/fastgate-python#installation)
 
 ## Make it persistent
+
+This prevents the exploit from being removed when the NVRAM is reset (i.e. when you press the reset button). Note that changes to `/etc` are overwritten by firmware upgrades.
+
 1. Remount root filesystem read-write: see [wiki page](https://github.com/Nimayer/fastgate-toolkit/wiki/Make-persistent-changes-to-filesystem)
 1. Push [`sshd.sh`](https://raw.githubusercontent.com/Nimayer/fastgate-toolkit/master/sshd.sh) to the gateway (i.e. with an HTTP server or a USB drive, see [Getting files into the gateway](https://github.com/Nimayer/fastgate-toolkit/wiki/Getting-files-into-the-gateway))
 1. Copy the init script and enable it
