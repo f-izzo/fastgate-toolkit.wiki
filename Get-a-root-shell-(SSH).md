@@ -1,3 +1,7 @@
+# Note
+The exploit only worked in Askey FastGates and it has been fixed in later firmware versions.
+Also, the `sh` command in the `st_shell` has been removed. There are ways around this but we decided not to publish the newer exploits. It's fairly easy to find them if you reverse-engineer the binaries.
+
 ## Enable SSH and Telnet daemons on local network
 This enables the daemons using NVRAM variables, you will lose access if you reset the router.
 
